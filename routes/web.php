@@ -17,6 +17,12 @@ Route::middleware(['auth'])->group(function () {
     })->name('dashboard');
 });
 
+Route::get('/health', function () {
+    return response()->json([
+        'status' => 'healthy'
+    ], 200);
+});
+
 require __DIR__.'/settings.php';
 require __DIR__.'/auth.php';
 require __DIR__.'/admin-web.php';
