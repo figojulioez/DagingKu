@@ -496,6 +496,4 @@ app.delete("/api/admin/recipes/:id", requireAdminSecret, async (req, res) => {
   }
 });
 
-app.listen(PORT, () => {
-  console.log("Server is running on PORT:", PORT);
-});
+export default app;
